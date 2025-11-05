@@ -1,0 +1,10 @@
+openai
+langchain
+langchain-community
+faiss-cpu
+python-dotenv
+pypdf
+requests
+langchain-openai
+langchain_core
+langchain_text_splitters

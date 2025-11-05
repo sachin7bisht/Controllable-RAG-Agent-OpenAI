@@ -1,0 +1,9 @@
+# Environments
+__pycache__/
+*.pyc
+crag_venv/
+.env
+data/vectorstore/
+.ipynb_checkpoints/
+.DS_Store
+texy.ipynb

@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.crag_venv/
+data/vectorstore/
